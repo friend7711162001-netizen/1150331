@@ -1,0 +1,65 @@
+body {
+  background: linear-gradient(135deg, #ffe4ec, #fff6fb);
+  font-family: "Microsoft JhengHei";
+  margin: 0;
+}
+
+.title {
+  text-align: center;
+  color: #ff4da6;
+}
+
+/* 🔥 三欄併排 */
+.layout {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* 每個欄位 */
+.panel {
+  flex: 1;
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  height: 85vh;
+  overflow-y: auto;
+  box-shadow: 0 8px 20px rgba(255,182,193,0.5);
+}
+
+h2 {
+  color: #ff4da6;
+}
+
+/* 表單 */
+input, select {
+  width: 95%;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ffc0cb;
+}
+
+/* 按鈕 */
+button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  border: none;
+  border-radius: 15px;
+  background: linear-gradient(45deg, #ff85c1, #ff5fa2);
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* 記錄 */
+li {
+  list-style: none;
+  padding: 8px;
+  border-bottom: 1px dashed pink;
+  font-size: 14px;
+}
